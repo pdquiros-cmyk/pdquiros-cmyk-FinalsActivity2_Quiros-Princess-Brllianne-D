@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My PHP Activities</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 30px; background-color: #fdf2f7; color: #333; }
+        h2 { color: #d81b60; border-bottom: 2px solid #f8bbd0; display: inline-block; padding-bottom: 5px; margin-top: 30px; }
+        .box { background-color: #ffffff; border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; box-shadow: 2px 2px 10px rgba(0,0,0,0.05); }
+        .answer-text { font-style: italic; color: #555; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<?php
+
+echo "<h2>Activity 1: Basic Output</h2>";
+echo "<div class='box'>";
+    echo "Name: Princess Brllianne Quiros<br>";
+    echo "Course: BSIT";
+echo "</div>";
+
+echo "<div class='answer-text'>";
+    echo "1. A semicolon ( ; ) is used to terminate a statement.<br>";
+    echo "2. Echo is faster than print because it does not return a value.";
+echo "</div>";
+
+
+
+echo "<h2>Activity 2: Multiple Outputs</h2>";
+echo "<div class='box'>";
+    echo "Welcome!<br>";
+    echo "This is PHP.<br>";
+    echo "Enjoy coding!";
+echo "</div>";
+
+
+
+echo "<h2>Activity 3: Declaring Variables</h2>";
+$name = "Princess Brllianne Quiros";
+$age = 18;
+$course = "BSIT";
+
+echo "<div class='box'>";
+    echo "Name: $name<br>";
+    echo "Age: $age<br>";
+    echo "Course: $course";
+echo "</div>";
+
+
+
+echo "<h2>Activity 4: Variable Rules</h2>";
+$num = 18;
+echo "<div class='box'>";
+    echo "The value of the variable is: $num";
+echo "</div>";
+
+
+
+echo "<h2>Activity 5: Arithmetic Operators</h2>";
+$a = 10;
+$b = 3;
+$sum = $a + $b;
+$diff = $a - $b;
+$product = $a * $b;
+$div = $a / $b;
+
+echo "<div class='box'>";
+    echo "Addition: $sum<br>";
+    echo "Subtraction: $diff<br>";
+    echo "Multiplication: $product<br>";
+    echo "Division: " . round($div, 2); 
+echo "</div>";
+
+
+
+echo "<h2>Activity 6: Assignment Operators</h2>";
+$x = 5;
+$x += 3;
+echo "<div class='box'>";
+    echo "Initial value: 5, after += 3 the result is: $x";
+echo "</div>";
+
+
+
+echo "<h2>Activity 7: Comparison Operators</h2>";
+$a = 10;
+$b = 5;
+echo "<div class='box'>";
+    echo "Is $a > $b? "; var_dump($a > $b); echo "<br>";
+    echo "Is $a == $b? "; var_dump($a == $b);
+echo "</div>";
+
+
+
+echo "<h2>Mini Project: Calculator</h2>";
+$num1 = 8;
+$num2 = 4;
+
+echo "<div class='box'>";
+    echo "Numbers: $num1 and $num2<br><br>";
+    echo "Sum: " . ($num1 + $num2) . "<br>";
+    echo "Difference: " . ($num1 - $num2) . "<br>";
+    echo "Product: " . ($num1 * $num2) . "<br>";
+    echo "Quotient: " . ($num1 / $num2);
+echo "</div>";
+?>
+
+</body>
+</html>
